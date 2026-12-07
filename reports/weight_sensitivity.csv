@@ -1,0 +1,7 @@
+criterion,weight_change,high_area_ha,change_vs_base_pct,best_site_still_high
+slope,-20%,953.8,0.2,True
+slope,+20%,971.5,2.1,True
+distance_to_stream,-20%,955.5,0.4,True
+distance_to_stream,+20%,952.6,0.1,True
+height_above_drainage,-20%,973.0,2.2,True
+height_above_drainage,+20%,950.4,-0.2,True
